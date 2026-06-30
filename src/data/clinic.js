@@ -9,8 +9,7 @@ export const clinic = {
   phone: '+5593992332000',
   email: 'bichosadio@hotmail.com',
   pixKey: '05868505000196',
-  // ⚠️ Atualizar para a URL real do site após publicar (Vercel, domínio próprio, etc.)
-  cardUrl: 'https://bichosadio.com.br',
+  cardUrl: 'https://bichosadio.netlify.app/',
 }
 
 export const marquee = [
@@ -153,3 +152,6 @@ export const products = [
     image: '/images/camabs.png',
   },
 ]
+export const valtryx = {
+  name: 'Valtryx Systems'
+}

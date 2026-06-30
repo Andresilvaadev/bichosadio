@@ -1,5 +1,5 @@
 import Icon from './Icon.jsx'
-import { socials, clinic } from '../data/clinic.js'
+import { socials, clinic, valtryx } from '../data/clinic.js'
 
 export default function Footer() {
   return (
@@ -42,9 +42,17 @@ export default function Footer() {
         </a>
       </div>
 
-      <p className="footer__credit">
-        © {new Date().getFullYear()} {clinic.name}. Feito com carinho para os pets de Altamira.
-      </p>
+    <p className="footer__credit">
+  © {new Date().getFullYear()} {clinic.name}. Desenvolvido pela{" "}
+  <a
+    href="https://valtryxsystems.com.br/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    {valtryx.name}
+  </a>
+  , com carinho para os pets de Altamira.
+</p>
     </footer>
   )
 }
